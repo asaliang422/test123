@@ -246,7 +246,7 @@
               "id": "veZez",
               "name": "Spacer",
               "width": "fill_container",
-              "height": "fill_container",
+              "height": 381,
               "layout": "vertical"
             },
             {
