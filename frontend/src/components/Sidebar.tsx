@@ -55,9 +55,7 @@ export function Sidebar() {
 
       {/* Footer */}
       <div className="flex h-14 items-center gap-2.5 rounded-2xl border border-dark-border px-3 py-2.5">
-        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-dark-secondary text-xs font-medium text-text-secondary">
-          A
-        </div>
+        <img src="https://images.unsplash.com/photo-1582576988722-2015ed23421e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=80" alt="Avatar" className="h-8 w-8 rounded-full object-cover" />
         <span className="text-[13px] font-semibold text-text-primary">
           Asa Liang
         </span>

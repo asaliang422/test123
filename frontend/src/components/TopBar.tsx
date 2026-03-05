@@ -56,9 +56,7 @@ export function TopBar() {
             <path d="M13.73 21a2 2 0 01-3.46 0" />
           </svg>
         </button>
-        <div className="flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-full border-2 border-white bg-dark-secondary text-xs font-medium text-text-secondary">
-          A
-        </div>
+        <img src="https://images.unsplash.com/photo-1582576988722-2015ed23421e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=80" alt="Avatar" className="h-9 w-9 md:h-10 md:w-10 rounded-full border-2 border-white object-cover" />
       </div>
 
       {/* Mobile search overlay */}

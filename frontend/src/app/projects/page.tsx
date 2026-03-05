@@ -83,7 +83,7 @@ export default function ProjectsPage() {
               onClick={() => setActiveTab(tab)}
               className={`h-7 md:h-8 whitespace-nowrap rounded-full px-2.5 md:px-3.5 py-1 md:py-1.5 text-[11px] md:text-xs transition-colors ${
                 activeTab === tab
-                  ? "bg-accent font-semibold text-white"
+                  ? "bg-white/15 font-semibold text-white"
                   : "border border-dark-border font-medium text-text-tertiary hover:text-text-primary"
               }`}
             >
@@ -153,7 +153,7 @@ export default function ProjectsPage() {
         {projects.map((project, i) => (
           <div
             key={i}
-            className="rounded-xl border border-dark-border bg-dark-card p-3.5"
+            className="rounded-2xl border border-dark-border bg-dark-card p-3.5"
           >
             <div className="flex items-start justify-between gap-2">
               <div className="min-w-0 flex-1">

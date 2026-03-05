@@ -30,7 +30,7 @@ export default function GeneratePage() {
           onClick={() => setMobileTab("settings")}
           className={`flex-1 rounded-lg py-2 text-xs font-semibold transition-colors ${
             mobileTab === "settings"
-              ? "bg-accent text-white"
+              ? "bg-dark-secondary text-text-primary"
               : "text-text-secondary"
           }`}
         >
@@ -40,7 +40,7 @@ export default function GeneratePage() {
           onClick={() => setMobileTab("preview")}
           className={`flex-1 rounded-lg py-2 text-xs font-semibold transition-colors ${
             mobileTab === "preview"
-              ? "bg-accent text-white"
+              ? "bg-dark-secondary text-text-primary"
               : "text-text-secondary"
           }`}
         >
